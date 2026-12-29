@@ -6,6 +6,8 @@
 A local-first freelancer milestone and receipt workbench.
 </div>
 
+**[Open the live demo](https://milestoneledger.vercel.app/)**
+
 ## Preview
 
 ![Fictional ₹20,000 ledger after a manually entered fictional advance](docs/02-receipt.png)
@@ -75,7 +77,7 @@ This is a reconstructed release, not a byte-identical copy of a prior temporary 
 - Three axe-core WCAG 2 A/AA and 2.1 A/AA automated scans (empty, populated, mobile) found zero violations after contrast fixes. This is not a full accessibility certification.
 - Four original screenshots captured against the actual app, using fictional sample data.
 
-Reproduce browser tests with `npm run preview` then `python tests/browser.py` (Playwright Chromium + Poppler's `pdftotext` required). Optionally supply an installed Chromium via `CHROMIUM_EXECUTABLE`. Hosted deployment, other browsers and physical-device install are not verified here.
+Reproduce browser tests with `npm run preview` then `python tests/browser.py` (Playwright Chromium + Poppler's `pdftotext` required). Optionally supply an installed Chromium via `CHROMIUM_EXECUTABLE`. Public production demo returned HTTP 200. A fresh browser context tested the fictional plan, manually entered fictional advance, redacted actual JSON download, correction history and reload persistence on the live site, with no page errors and only same-origin requests. Local cold-offline writes passed; hosted cold-offline behavior, other browsers and physical-device install remain unverified.
 
 ## Privacy and limitations
 

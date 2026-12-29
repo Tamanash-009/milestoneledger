@@ -1,6 +1,6 @@
 {
   "name": "MilestoneLedger recovery",
-  "status": "35 model checks passed; static build passed; 45 real browser checks + 3 axe scans passed; 4 real screenshots",
+  "status": "35 model checks passed; static build passed; 45 real browser checks + 3 axe scans passed; 4 real screenshots; signed-out public UI synthetic plan/receipt, JSON, correction and persistence passed",
   "files": [
     {
       "path": ".gitignore",
@@ -9,8 +9,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "218aa6b8b64b82a43e720d2922ca8bb47abff4cb1c1f79d05f5614dc408d17ba",
-      "bytes": 5196
+      "sha256": "04fc6a496e671b62e23f290d602224bfeb8fa6bb66a0be320e1308afcf175c3a",
+      "bytes": 5571
     },
     {
       "path": "build.mjs",
