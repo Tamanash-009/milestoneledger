@@ -12,17 +12,19 @@ A local-first freelancer milestone and receipt workbench.
 
 ![Fictional ₹20,000 ledger after a manually entered fictional advance](docs/02-receipt.png)
 
-<details><summary>Mobile workspace, empty onboarding and correction history</summary>
+### More of the workspace
 
-![Mobile workspace](docs/04-mobile.png)
-
-![First-run workspace](docs/01-overview.png)
-
-![Fictional correction preserves original receipt](docs/03-correction.png)
-
-</details>
+| Mobile workspace | First-run workspace | Correction history |
+| --- | --- | --- |
+| ![Phone-width milestone ledger](docs/04-mobile.png) | ![Empty workspace and onboarding](docs/01-overview.png) | ![Fictional correction preserves original receipt](docs/03-correction.png) |
 
 Every amount and note shown in these screenshots is fictional demonstration data. No client, actual transaction, bank payment or financial result is represented.
+
+## Who it is for and why it matters
+
+Built for **freelancers, independent contractors and small service studios** that agree on milestone-based work and need a straightforward way to reconcile manually confirmed receipts. Spreadsheet rounding, partial payments and corrections can make simple project balances difficult to explain; MilestoneLedger keeps the agreed allocation and recorded history together.
+
+Use it to plan a 70/30 or custom split, record a partial advance, review the remaining balance, correct a mistaken entry without silently removing history, and export a redacted project summary. It complements your own bank records and bookkeeping rather than processing or verifying money.
 
 ## The workflow
 
