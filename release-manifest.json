@@ -1,0 +1,106 @@
+{
+  "name": "MilestoneLedger recovery",
+  "status": "35 model checks passed; static build passed; 45 real browser checks + 3 axe scans passed; 4 real screenshots",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "a0c966a80a1290aef812945fb9bfd45a63832f5275f344beaa36b83574ae83bc",
+      "bytes": 43
+    },
+    {
+      "path": "README.md",
+      "sha256": "218aa6b8b64b82a43e720d2922ca8bb47abff4cb1c1f79d05f5614dc408d17ba",
+      "bytes": 5196
+    },
+    {
+      "path": "build.mjs",
+      "sha256": "c916400a4ae0bbd238b68a4e3663f4185ef2d17669d3ae5e7c5d906ea050b2f1",
+      "bytes": 250
+    },
+    {
+      "path": "docs/01-overview.png",
+      "sha256": "c40795b5e56cf48cf8de2466e14f1f561032826056fae6ef06b3f59970761869",
+      "bytes": 192279
+    },
+    {
+      "path": "docs/02-receipt.png",
+      "sha256": "86c5b33237edcd4970bf0729355e371107ac1a998ce9ce740cce56d5f70b64be",
+      "bytes": 209491
+    },
+    {
+      "path": "docs/03-correction.png",
+      "sha256": "d5c37fef6dd8a487dc45e85725f0088e745385df81a088dbd0d8de0f57b51853",
+      "bytes": 212283
+    },
+    {
+      "path": "docs/04-mobile.png",
+      "sha256": "aec4ed3c0f23cf5009271b261158aea1fb28962394e53db31466a63e44b3256d",
+      "bytes": 182397
+    },
+    {
+      "path": "package.json",
+      "sha256": "7b26bc72e79a2d333141907f50cebccae7bae2d1932625e6f894b1c0b00ac79b",
+      "bytes": 212
+    },
+    {
+      "path": "public/app.mjs",
+      "sha256": "f882d9f47e43dc5bfa127ff30cfd07e1bc4f105d80814d83b8094b7303d62ca2",
+      "bytes": 11432
+    },
+    {
+      "path": "public/icon-192.png",
+      "sha256": "879d309b30f51462e60391ec87ea9b61433239c24ee01420b7779a1a7c2241b8",
+      "bytes": 1027
+    },
+    {
+      "path": "public/icon-512.png",
+      "sha256": "6b5c077fa0ac67c248968de1e824af68a776f95d8099c6b19cc0f9c9eb5fc7f7",
+      "bytes": 2890
+    },
+    {
+      "path": "public/icon.svg",
+      "sha256": "21886d25dcbc8bf075d0500a48257b3da7faebadfc8798a3f439a10da59df945",
+      "bytes": 456
+    },
+    {
+      "path": "public/index.html",
+      "sha256": "beac89c6b4eb697f400db924857213bd98b7f313a1210d6a018d799c4da549cb",
+      "bytes": 6619
+    },
+    {
+      "path": "public/manifest.webmanifest",
+      "sha256": "43a55505ca5db2105cd7d5536bcbace874e1e12382d6eb8dd229d747a61e0d41",
+      "bytes": 446
+    },
+    {
+      "path": "public/model.mjs",
+      "sha256": "28b2cf1bdc5b087c7831ab5d5e2589ab9aca1a8d1c489df0291769d8e80145ff",
+      "bytes": 5898
+    },
+    {
+      "path": "public/styles.css",
+      "sha256": "598aa5d4f496094afed68483bcdc9c9665547413f0de7ec1e3b3e8fdea084cca",
+      "bytes": 9459
+    },
+    {
+      "path": "public/sw.js",
+      "sha256": "d6cf87b907e3ac53c9c4f7130c298f0d558ccc1611c33d4ff4676ad06c990d2f",
+      "bytes": 868
+    },
+    {
+      "path": "tests/browser.py",
+      "sha256": "00f6a12c278ab8b223ff49a1a5be1581e5d9f5baa285c224cdd76d5ea4d4e83a",
+      "bytes": 8321
+    },
+    {
+      "path": "tests/model.test.mjs",
+      "sha256": "0d4907296ffe5f84921f15a50eb7b5be98ee579793aaaf8d978a152f5e6d4ca5",
+      "bytes": 4317
+    },
+    {
+      "path": "vercel.json",
+      "sha256": "2bfb715ee02de2f88faadf2999403736992198cef9ed0263dbcdd1b5bfa31d13",
+      "bytes": 499
+    }
+  ]
+}
